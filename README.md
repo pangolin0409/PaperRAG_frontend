@@ -1,9 +1,8 @@
 # Paper RAG
+
 專案概述 (Project Overview)
 這個專案旨在解決學術研究者、學生或任何需要從下載過的論文中快速找印象中論文片段。
-
 本專案透過 RAG (Retrieval-Augmented Generation) 技術，讓使用者能用自然語言與上傳的 PDF 文件進行互動式問答。使用者不再需要通讀全文，而是可以直接提問，系統會根據使用的問題搜尋最高度相關的論文片段，並產生出對應的答案。
----
 
 ## 軟體功能
 
@@ -44,8 +43,8 @@
 
 1.  **Clone 專案**
     ```bash
-    git clone [您的專案 Git URL]
-    cd [專案名稱]
+    git clone https://github.com/pangolin0409/PaperRAG_frontend.git
+    cd PaperRAG_frontend
     ```
 
 2.  **安裝依賴**
